@@ -6,7 +6,7 @@ I work in tech strategy and AI at EY-Parthenon in Gurugram, India. Outside work 
 
 ## What I've built
 
-- [AI Job-Search Agent](https://github.com/VidhishaJain/ai-job-search-agent): runs every weekday, pulls job alerts, scores roles against my CV and prepares an apply sheet. Nothing is sent without my approval.
+- [AI Job-Search Agent](https://github.com/VidhishaJain/ai-job-search-agent): built in October 2026 to run every weekday, pull job alerts, score roles against my CV and prepare an apply sheet. Nothing was sent without my approval.
 - [AI Governance Brief](https://github.com/VidhishaJain/ai-governance-brief): a scheduled agent that writes me a twice-weekly brief on AI policy and regulation, built only from primary sources.
 - [Claude Skills](https://github.com/VidhishaJain/claude-skills): eight custom skills that encode my writing standards and guardrails, including a humanizer you can install yourself.
 - [AI Law Explainer](https://github.com/VidhishaJain/ai-law-explainer): my first Python project. It downloads four articles of the EU AI Act, has Gemini explain each in plain English, then has it check its own explanation against the law.
