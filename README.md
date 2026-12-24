@@ -10,6 +10,7 @@ I work in tech strategy and AI at EY-Parthenon in Gurugram, India. Outside work 
 - [AI Governance Brief](https://github.com/VidhishaJain/ai-governance-brief): a scheduled agent that writes me a twice-weekly brief on AI policy and regulation, built only from primary sources.
 - [Claude Skills](https://github.com/VidhishaJain/claude-skills): eight custom skills that encode my writing standards and guardrails, including a humanizer you can install yourself.
 - [AI Law Explainer](https://github.com/VidhishaJain/ai-law-explainer): my first Python project. It downloads four articles of the EU AI Act, has Gemini explain each in plain English, then has it check its own explanation against the law.
+- [AI Policy Reader](https://github.com/VidhishaJain/ai-policy-reader): a Python project that asks the same seven questions of official AI policy documents from the EU, India, the UK and Singapore, checks every quote in code, and puts the answers in one table.
 
 ## What I write
 
